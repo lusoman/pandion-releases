@@ -1,10 +1,10 @@
 # Pandion
 
-A fast, classic programmer's text editor for Linux and Windows, in the
-style of the lightweight Windows editors of the early 2000s. It has tabbed
-documents, a document list, a clip library, keystroke macros, external tools
-with clickable output, find in files, side-by-side compare, log-file
-following and a dark theme.
+A fast, classic programmer's text editor for Linux, in the style of the
+lightweight Windows editors of the early 2000s. It has tabbed documents, a
+document list, a clip library, keystroke macros, external tools with clickable
+output, find in files, side-by-side compare, log-file following and a dark
+theme.
 
 This repository only holds downloads. Get them from
 [Releases](https://github.com/lusoman/pandion-releases/releases).
