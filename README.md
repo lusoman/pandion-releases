@@ -15,7 +15,7 @@ For Ubuntu 24.04+, Linux Mint 22+ and Debian 12+. It uses your system's own Qt,
 which apt installs for you:
 
 ```sh
-sudo apt install ./pandion_1.0.3-1_all.deb
+sudo apt install ./pandion_1.0.4-1_all.deb
 ```
 
 Pandion then appears in your applications menu. To remove it:
@@ -26,8 +26,8 @@ Pandion then appears in your applications menu. To remove it:
 One file, with nothing to install:
 
 ```sh
-chmod +x Pandion-1.0.3-x86_64.AppImage
-./Pandion-1.0.3-x86_64.AppImage [files...]
+chmod +x Pandion-1.0.4-x86_64.AppImage
+./Pandion-1.0.4-x86_64.AppImage [files...]
 ```
 
 It runs on 64-bit (x86_64) Linux from about 2021 onwards (glibc 2.34+): Ubuntu
